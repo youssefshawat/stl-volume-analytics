@@ -21,8 +21,8 @@ Ensure you have **Python 3.8+** installed on your system.
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/youssefshawat/STL-Volume-Analytics.git](https://github.com/youssefshawat/STL-Volume-Analytics.git)
-    cd STL-Volume-Analytics
+    git clone https://github.com/youssefshawat/1ST-Program-With-PYTHON.git
+    cd 1ST-Program-With-PYTHON
     ```
 2.  **Install the package:**
     ```bash
@@ -60,12 +60,11 @@ Metals: Aluminum, Steel, Titanium, Brass, Copper, Gold (14K/18K).
 
 Specialty: Carbon Fiber (3k CFRP), Alumide, Red Oak.
 
-👨‍💻 About the Author
-Youssef Yasser (Youssef Shawat)
-Data Science & AI Student @ِ ANU 
+## 👨‍💻 Author
 
-GitHub: github.com/youssefshawat
+**Youssef Shawat** (Youssef Yasser) — AI & Data Science Student @ Alexandria University
 
-LinkedIn: www.linkedin.com/inyoussef-shawat-49971939
-
-Watsapp :+20 01284926787
+- GitHub: [@youssefshawat](https://github.com/youssefshawat)
+- LinkedIn: [youssef-shawat-49971939](https://www.linkedin.com/in/youssef-shawat-49971939)
+- Email: [youssefshawat542@gmail.com](mailto:youssefshawat542@gmail.com)
+- WhatsApp: [+20 128 492 6787](https://wa.me/201284926787)
