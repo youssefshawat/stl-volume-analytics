@@ -21,8 +21,8 @@ Ensure you have **Python 3.8+** installed on your system.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/youssefshawat/1ST-Program-With-PYTHON.git
-    cd 1ST-Program-With-PYTHON
+    git clone https://github.com/youssefshawat/stl-volume-analytics.git
+    cd stl-volume-analytics
     ```
 2.  **Install the package:**
     ```bash
